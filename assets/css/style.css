@@ -1059,8 +1059,9 @@ html[data-demarrage="on"] .demarrage{
   font-family:var(--display);font-size:.76rem;font-weight:500;line-height:1.35;
   letter-spacing:.012em;color:#f3d79a;
   animation:monterDoux .7s cubic-bezier(.22,.61,.36,1) 1.2s both;
+  pointer-events:none; /* ne bloque jamais un clic sur ce qui est dessous */
 }
 @media (max-width:560px){
-  .maquette{font-size:.7rem;padding:.55rem .9rem;left:.7rem;right:.7rem;bottom:.7rem;max-width:none;text-align:center}
+  .maquette{font-size:.66rem;padding:.45rem .8rem;left:.6rem;bottom:.6rem;max-width:calc(100vw - 1.2rem)}
 }
 /* .maquette{display:none} */
