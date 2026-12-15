@@ -1062,6 +1062,9 @@ html[data-demarrage="on"] .demarrage{
   pointer-events:none; /* ne bloque jamais un clic sur ce qui est dessous */
 }
 @media (max-width:560px){
-  .maquette{font-size:.66rem;padding:.45rem .8rem;left:.6rem;bottom:.6rem;max-width:calc(100vw - 1.2rem)}
+  /* Sur telephone, la pastille se reduit a deux mots : elle ne doit pas
+     recouvrir la ligne d'urgence, qui est l'element le plus important. */
+  .maquette{font-size:.66rem;padding:.45rem .85rem;left:.6rem;bottom:.6rem;max-width:calc(100vw - 1.2rem)}
+  .maquette__detail{display:none}
 }
 /* .maquette{display:none} */
