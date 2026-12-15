@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAPEDS Angondjé</title>
+<meta name="claude:search" content="Site institutionnel du CAPEDS, Centre d'Accueil pour Enfants en Difficultes Sociales d'Angondje, a Libreville au Gabon. La page presente la mission du centre, ses domaines d'action, le parcours d'un enfant recueilli, ses actions recentes en photos, un temoignage, un appel au soutien et un formulaire de contact. Design corporate bleu marine avec hero photographique plein cadre, navigation transparente, cartes a cheval sur le hero et bande marine de realisations. Autres noms : site CAPEDS, centre d'accueil enfants Gabon, landing page institution publique.">
+<meta name="description" content="Le CAPEDS, Centre d'Accueil pour Enfants en Difficultés Sociales d'Angondjé, met à l'abri les enfants signalés à Libreville : accueil d'urgence 24h/24, protection, soins, scolarisation et retour en famille.">
+<link rel="icon" href="assets/img/logo-capeds.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>(function(d){var r=d.documentElement;r.setAttribute('data-motion','on');r.setAttribute('data-demarrage','on');setTimeout(function(){r.removeAttribute('data-demarrage');},5000);setTimeout(function(){if(!window.__capeds){r.removeAttribute('data-motion');r.removeAttribute('data-demarrage');}},2500);})(document);</script>
+</head>
+<body>
+  <!-- ====================== ECRAN DE DEMARRAGE ====================== -->
+  <div class="demarrage" id="demarrage" role="status" aria-label="Chargement du site">
+    <div class="demarrage__bloc">
+      <span class="demarrage__logo">
+        <span class="demarrage__halo" aria-hidden="true"></span>
+        <span class="demarrage__halo demarrage__halo--2" aria-hidden="true"></span>
+        <span class="demarrage__pastille"><img src="assets/img/logo-capeds.jpg" alt="" width="240" height="240" fetchpriority="high"></span>
+      </span>
+      <p class="demarrage__nom">CAPEDS</p>
+      <p class="demarrage__sous">Centre d’Accueil pour Enfants en Difficultés Sociales</p>
+      <div class="demarrage__chargement">
+        <span class="demarrage__barre" aria-hidden="true"><i id="demarrage-jauge"></i></span>
+        <span class="demarrage__pourcent" id="demarrage-valeur" aria-hidden="true">0&nbsp;%</span>
+      </div>
+      <p class="demarrage__lieu">Angondjé &middot; Libreville &middot; Gabon</p>
+    </div>
+  </div>
+  </div>
+
+
+<a class="saut-contenu" href="#contenu">Aller au contenu principal</a>
+
+<header class="entete" id="entete">
+  <span class="entete__progres" id="progres" aria-hidden="true"></span>
+  <div class="colonne">
+    <a class="marque" href="index.html" aria-label="CAPEDS, retour à l’accueil">
+      <span class="marque__pastille"><img src="assets/img/logo-capeds.jpg" alt="" width="56" height="56"></span>
+      <span class="marque__texte">
+        <span class="marque__nom">CAPEDS</span>
+        <span class="marque__sous">Accueil &middot; Protection &middot; Éducation</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="le-centre.html">Le centre</a></li>
+        <li><a href="actions.html">Nos actions</a></li>
+        <li><a href="soutenir.html">Soutenir</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="entete__actions">
+      <a class="bouton bouton--primaire bouton--petit" href="contact.html#signaler">Signaler un enfant</a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <!-- ====================== HERO : CARROUSEL ====================== -->
+  <section class="hero" id="hero" aria-roledescription="carrousel" aria-label="Les missions du CAPEDS">
+
+    <div class="hero__fonds" aria-hidden="true">
+      <div class="hero__fond" data-actif="oui"><img src="assets/img/photos/hero-accueil.jpg" alt="" width="1400" height="930" fetchpriority="high"></div>
+      <div class="hero__fond"><img src="assets/img/photos/protection.jpg" alt="" width="1000" height="667" decoding="async"></div>
+      <div class="hero__fond" data-miroir="oui"><img src="assets/img/photos/soins.jpg" alt="" width="1500" height="844" decoding="async"></div>
+      <div class="hero__fond"><img src="assets/img/photos/ecole.jpg" alt="" width="900" height="600" decoding="async"></div>
+      <div class="hero__fond"><img src="assets/img/photos/marche.jpg" alt="" width="900" height="600" decoding="async"></div>
+      <div class="hero__fond"><img src="assets/img/photos/groupe.jpg" alt="" width="1200" height="800" decoding="async"></div>
+    </div>
+
+    <div class="colonne hero__corps">
+      <div class="hero__pile" id="pile">
+
+        <article class="diapo" data-actif="oui" role="group" aria-roledescription="volet" aria-label="1 sur 6 : notre mission">
+          <p class="surtitre"><span class="point" aria-hidden="true"></span>Angondjé &middot; Libreville &middot; Gabon</p>
+          <h1>Accueillir, protéger, éduquer chaque enfant.</h1>
+          <p class="hero__chapo">Le CAPEDS recueille les enfants en difficulté sociale signalés à Libreville. Mise à l’abri immédiate, soins, retour à l’école, puis retour en famille chaque fois que la situation le permet.</p>
+          <div class="hero__actions">
+            <a class="bouton bouton--primaire" href="le-centre.html">Découvrir le centre</a>
+            <a class="bouton bouton--fantome" href="contact.html#signaler">Signaler un enfant</a>
+          </div>
+        </article>
+
+        <article class="diapo" role="group" aria-roledescription="volet" aria-label="2 sur 6 : mise à l’abri">
+          <p class="surtitre"><span class="point" aria-hidden="true"></span>Accueil d’urgence &middot; 24h/24</p>
+          <h2>Un lit le soir même, sous 72 heures.</h2>
+          <p class="hero__chapo">Huit places d’urgence restent disponibles en permanence. Admission, repas, vêtements et examen médical d’entrée dès l’arrivée, à toute heure du jour et de la nuit.</p>
+          <div class="hero__actions">
+            <a class="bouton bouton--primaire" href="le-centre.html#parcours">Le parcours d’accueil</a>
+            <a class="bouton bouton--fantome" href="contact.html#signaler">Signaler un enfant</a>
+          </div>
+        </article>
+
+        <article class="diapo" role="group" aria-roledescription="volet" aria-label="3 sur 6 : soins et santé">
+          <p class="surtitre"><span class="point" aria-hidden="true"></span>Santé &middot; Suivi médical</p>
+          <h2>Un bilan de santé dès le premier jour.</h2>
+          <p class="hero__chapo">Examen d’entrée, vaccination remise à jour, soins courants à l’infirmerie et écoute psychologique. Chaque enfant accueilli a son dossier de santé, tenu avec le centre de santé de la commune.</p>
+          <div class="hero__actions">
+            <a class="bouton bouton--primaire" href="actions.html">Nos domaines d’action</a>
+            <a class="bouton bouton--fantome" href="contact.html#signaler">Signaler un enfant</a>
+          </div>
+        </article>
+
+        <article class="diapo" role="group" aria-roledescription="volet" aria-label="4 sur 6 : école et métier">
+          <p class="surtitre"><span class="point" aria-hidden="true"></span>Éducation &middot; Formation</p>
+          <h2>Retour à l’école, et un métier au bout.</h2>
+          <p class="hero__chapo">Classe de remise à niveau au centre, puis inscription dans un établissement partenaire. Pour les adolescents, apprentissage en menuiserie, couture, mécanique ou restauration.</p>
+          <div class="hero__actions">
+            <a class="bouton bouton--primaire" href="actions.html">Nos programmes</a>
+            <a class="bouton bouton--fantome" href="soutenir.html">Soutenir le centre</a>
+          </div>
+        </article>
+
+        <article class="diapo" role="group" aria-roledescription="volet" aria-label="5 sur 6 : retour en famille">
+          <p class="surtitre"><span class="point" aria-hidden="true"></span>Réinsertion &middot; Suivi sur douze mois</p>
+          <h2>Repartir avec une famille, pas avec un dossier.</h2>
+          <p class="hero__chapo">Médiation familiale, famille d’accueil ou logement accompagné. Après la sortie, les visites de suivi se poursuivent pendant douze mois, chez l’enfant.</p>
+          <div class="hero__actions">
+            <a class="bouton bouton--primaire" href="le-centre.html#parcours">Le parcours d’accueil</a>
+            <a class="bouton bouton--fantome" href="soutenir.html">Devenir famille d’accueil</a>
+          </div>
+        </article>
+
+        <article class="diapo" role="group" aria-roledescription="volet" aria-label="6 sur 6 : soutenir le centre">
+          <p class="surtitre"><span class="point" aria-hidden="true"></span>Soutenir &middot; Dons et bénévolat</p>
+          <h2>Le centre tient par ceux qui s’engagent.</h2>
+          <p class="hero__chapo">Parrainage d’une scolarité, don de matériel, bénévolat au soutien scolaire, partenariat d’entreprise. Chaque appui est affecté à une dépense identifiée et figure au rapport annuel.</p>
+          <div class="hero__actions">
+            <a class="bouton bouton--primaire" href="soutenir.html">Les façons d’aider</a>
+            <a class="bouton bouton--fantome" href="contact.html">Nous contacter</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="hero__barre">
+        <div class="onglets" role="tablist" aria-label="Volets du carrousel">
+          <button class="onglet" type="button" role="tab" aria-selected="true" data-index="0">
+            <span class="onglet__rang">01</span>
+            <span class="onglet__nom">Notre mission</span>
+            <span class="onglet__jauge" aria-hidden="true"><i></i></span>
+          </button>
+          <button class="onglet" type="button" role="tab" aria-selected="false" data-index="1">
+            <span class="onglet__rang">02</span>
+            <span class="onglet__nom">Mise à l’abri</span>
+            <span class="onglet__jauge" aria-hidden="true"><i></i></span>
+          </button>
+          <button class="onglet" type="button" role="tab" aria-selected="false" data-index="2">
+            <span class="onglet__rang">03</span>
+            <span class="onglet__nom">Soins et santé</span>
+            <span class="onglet__jauge" aria-hidden="true"><i></i></span>
+          </button>
+          <button class="onglet" type="button" role="tab" aria-selected="false" data-index="3">
+            <span class="onglet__rang">04</span>
+            <span class="onglet__nom">École et métier</span>
+            <span class="onglet__jauge" aria-hidden="true"><i></i></span>
+          </button>
+          <button class="onglet" type="button" role="tab" aria-selected="false" data-index="4">
+            <span class="onglet__rang">05</span>
+            <span class="onglet__nom">Retour en famille</span>
+            <span class="onglet__jauge" aria-hidden="true"><i></i></span>
+          </button>
+          <button class="onglet" type="button" role="tab" aria-selected="false" data-index="5">
+            <span class="onglet__rang">06</span>
+            <span class="onglet__nom">Soutenir</span>
+            <span class="onglet__jauge" aria-hidden="true"><i></i></span>
+          </button>
+        </div>
+
+        <div class="hero__pied">
+          <div class="hero__fleches">
+            <button class="fleche" id="precedent" type="button" aria-label="Volet précédent">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
+            </button>
+            <button class="fleche" id="suivant" type="button" aria-label="Volet suivant">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </button>
+          </div>
+          <p class="hero__urgence">
+            <span class="sep" aria-hidden="true"></span>
+            Ligne d’urgence ouverte 24h/24 &middot; <strong>+241 00 00 00 00</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== TROIS PILIERS ====================== -->
+  <section class="piliers">
+    <div class="colonne">
+      <div class="piliers__grille">
+        <article class="pilier reveal">
+          <span class="pilier__icone" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>
+          </span>
+          <h3>Accueil d’urgence</h3>
+          <p>Mise à l’abri immédiate, de jour comme de nuit, pour tout enfant signalé ou qui se présente à la porte du centre.</p>
+          <a class="bouton bouton--ligne bouton--petit" href="le-centre.html#parcours">Le dispositif</a>
+        </article>
+
+        <article class="pilier reveal" data-delai="1">
+          <span class="pilier__icone" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.3-7.5-10.2A4.5 4.5 0 0 1 12 7.6a4.5 4.5 0 0 1 7.5 3.2C19.5 16.7 12 21 12 21Z"/></svg>
+          </span>
+          <h3>Protection et droits</h3>
+          <p>État civil, suivi médical et psychologique, accompagnement juridique et médiation avec la famille.</p>
+          <a class="bouton bouton--ligne bouton--petit" href="actions.html">Nos garanties</a>
+        </article>
+
+        <article class="pilier reveal" data-delai="2">
+          <span class="pilier__icone" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 4l9 3.5-9 3.5Z"/><path d="M7 10v5c0 1.7 2.2 3 5 3s5-1.3 5-3v-5"/><path d="M21 7.5V14"/></svg>
+          </span>
+          <h3>Éducation et insertion</h3>
+          <p>Retour à l’école, remise à niveau, formation professionnelle et accompagnement vers le premier emploi.</p>
+          <a class="bouton bouton--ligne bouton--petit" href="actions.html">Nos programmes</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== DOMAINES ====================== -->
+  <section class="section" id="domaines">
+    <div class="colonne">
+      <div class="entete-section reveal">
+        <p class="etiquette">Nos domaines d’action</p>
+        <h2>Quatre missions, un seul objectif</h2>
+        <p>Remettre l’enfant dans un cadre stable, et l’y maintenir une fois qu’il a quitté le centre.</p>
+        <span class="filet" aria-hidden="true"></span>
+      </div>
+
+      <div class="domaines">
+        <article class="domaine reveal">
+          <span class="domaine__icone" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/></svg>
+          </span>
+          <h3>Mise à l’abri</h3>
+          <p>60 places réparties en trois unités de vie, dont huit places d’urgence toujours disponibles.</p>
+          <a class="bouton bouton--ligne bouton--petit" href="le-centre.html#parcours">En savoir plus</a>
+        </article>
+
+        <article class="domaine reveal" data-delai="1">
+          <span class="domaine__icone" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/><circle cx="12" cy="12" r="9"/></svg>
+          </span>
+          <h3>Santé</h3>
+          <p>Infirmerie, bilan d’entrée, suivi nutritionnel et entretiens psychologiques individuels.</p>
+          <a class="bouton bouton--ligne bouton--petit" href="actions.html">En savoir plus</a>
+        </article>
+
+        <article class="domaine reveal" data-delai="2">
+          <span class="domaine__icone" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5"/></svg>
+          </span>
+          <h3>Scolarité</h3>
+          <p>Classe de remise à niveau interne, puis inscription dans un établissement partenaire.</p>
+          <a class="bouton bouton--ligne bouton--petit" href="actions.html">En savoir plus</a>
+        </article>
+
+        <article class="domaine reveal" data-delai="3">
+          <span class="domaine__icone" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 11.5a3 3 0 1 0-1.8-5.4"/><path d="M18 20c0-2.6-1.2-4.4-3-5.2"/></svg>
+          </span>
+          <h3>Réinsertion</h3>
+          <p>Médiation familiale, famille d’accueil ou logement accompagné, puis douze mois de suivi.</p>
+          <a class="bouton bouton--ligne bouton--petit" href="le-centre.html#parcours">En savoir plus</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== LE CENTRE ====================== -->
+  <section class="section section--clair" id="le-centre">
+    <div class="colonne">
+      <div class="apropos">
+        <div class="apropos__image reveal">
+          <img src="assets/img/photos/mission.jpg" alt="Un enfant regarde l’objectif devant les bâtiments du centre." width="900" height="700" loading="lazy" decoding="async">
+          <div class="apropos__cartouche">
+            <b>2016</b>
+            <span>Ouverture du centre d’Angondjé</span>
+          </div>
+        </div>
+
+        <div class="apropos__texte reveal" data-delai="1">
+          <p class="etiquette">Le centre</p>
+          <h2>Un établissement public au service des enfants d’Angondjé</h2>
+          <span class="filet" style="margin-left:0" aria-hidden="true"></span>
+          <p style="margin-top:1.5rem">Le CAPEDS reçoit les enfants orientés par les services sociaux, les commissariats, les établissements scolaires, les structures de santé et les associations de quartier, ainsi que ceux qui se présentent d’eux-mêmes. Aucun enfant ne repart sans qu’une solution ait été posée par écrit.</p>
+          <p>Le travail commence par le plus simple : un lit, un repas chaud, des vêtements propres, un examen médical d’entrée. Vient ensuite ce qui prend du temps et décide de la suite : comprendre d’où vient l’enfant, retrouver sa famille lorsqu’elle existe, reconstruire le lien quand il peut l’être.</p>
+
+          <ul class="liste">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+              <span>Un référent socio-éducatif nommé dès l’admission, jusqu’à la dernière visite de suivi.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+              <span>Charte de protection de l’image : aucun enfant accueilli n’est identifiable sur nos supports.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+              <span>Rapport d’activité annuel public, consultable au secrétariat du centre.</span>
+            </li>
+          </ul>
+
+          <div class="apropos__chiffres">
+            <div><b><span class="compteur" data-valeur="312">0</span></b><span>enfants accueillis depuis l’ouverture</span></div>
+            <div><b><span class="compteur" data-valeur="87">0</span>&nbsp;%</b><span>sortent vers une solution durable</span></div>
+            <div><b><span class="compteur" data-valeur="28">0</span></b><span>professionnels au quotidien</span></div>
+          </div>
+          <p class="note-maquette">Chiffres d’exemple pour la maquette, à remplacer par le rapport d’activité validé.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== ACTIONS ====================== -->
+  <section class="section section--marine" id="actions">
+    <div class="colonne">
+      <div class="entete-section reveal">
+        <p class="etiquette">Nos actions</p>
+        <h2>Ce que le centre mène sur le terrain</h2>
+        <p>Trois chantiers conduits avec les familles, les écoles et les structures de santé de la commune.</p>
+        <span class="filet" aria-hidden="true"></span>
+      </div>
+
+      <div class="actions">
+        <article class="action reveal">
+          <div class="action__photo">
+            <img src="assets/img/photos/ecole.jpg" alt="Des élèves assis dans une salle de classe colorée." width="900" height="563" loading="lazy">
+            <span class="action__tag">Éducation</span>
+          </div>
+          <div class="action__corps">
+            <h3>Rentrée scolaire accompagnée</h3>
+            <p>Inscription, fournitures, uniformes et transport pour les enfants du centre et ceux suivis en famille.</p>
+            <a class="bouton bouton--ligne bouton--petit" href="contact.html">Lire la suite</a>
+          </div>
+        </article>
+
+        <article class="action reveal" data-delai="1">
+          <div class="action__photo">
+            <img src="assets/img/photos/protection.jpg" alt="Une femme tient un jeune enfant dans ses bras." width="900" height="563" loading="lazy">
+            <span class="action__tag">Protection</span>
+          </div>
+          <div class="action__corps">
+            <h3>Unité des tout-petits</h3>
+            <p>Accueil des 3-6 ans dans une unité dédiée, avec veille de nuit renforcée et suivi nutritionnel.</p>
+            <a class="bouton bouton--ligne bouton--petit" href="contact.html">Lire la suite</a>
+          </div>
+        </article>
+
+        <article class="action reveal" data-delai="2">
+          <div class="action__photo">
+            <img src="assets/img/photos/accompagnement.jpg" alt="Une adulte lit avec un enfant, assis à l’extérieur." width="900" height="563" loading="lazy">
+            <span class="action__tag">Insertion</span>
+          </div>
+          <div class="action__corps">
+            <h3>Ateliers d’apprentissage</h3>
+            <p>Menuiserie, couture, mécanique et restauration pour les adolescents que l’école ne retient plus.</p>
+            <a class="bouton bouton--ligne bouton--petit" href="contact.html">Lire la suite</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== PARCOURS ====================== -->
+  <section class="section section--clair" id="parcours">
+    <div class="colonne">
+      <div class="entete-section reveal">
+        <p class="etiquette">Parcours de l’enfant</p>
+        <h2>Du signalement à la sortie accompagnée</h2>
+        <p>Cinq étapes, les mêmes pour tous les enfants accueillis, avec des délais que le centre s’engage à tenir.</p>
+        <span class="filet" aria-hidden="true"></span>
+      </div>
+
+      <ol class="parcours">
+        <span class="parcours__ligne" aria-hidden="true"></span>
+        <li class="etape reveal">
+          <span class="etape__puce" aria-hidden="true">01</span>
+          <span class="etape__delai">Jour et nuit</span>
+          <h3>Signalement</h3>
+          <p>Un voisin, un enseignant, un agent de police, un parent, ou l’enfant lui-même. Chaque appel est tracé et orienté dans l’heure.</p>
+        </li>
+        <li class="etape reveal" data-delai="1">
+          <span class="etape__puce" aria-hidden="true">02</span>
+          <span class="etape__delai">Sous 72 heures</span>
+          <h3>Mise à l’abri</h3>
+          <p>Admission, lit, repas, vêtements, examen médical d’entrée. L’enfant dort au centre le soir même si la situation l’exige.</p>
+        </li>
+        <li class="etape reveal" data-delai="2">
+          <span class="etape__puce" aria-hidden="true">03</span>
+          <span class="etape__delai">Semaines 1 à 3</span>
+          <h3>Évaluation</h3>
+          <p>Bilan social, médical et psychologique. Recherche de la famille, de l’état civil et de la dernière scolarité connue.</p>
+        </li>
+        <li class="etape reveal" data-delai="3">
+          <span class="etape__puce" aria-hidden="true">04</span>
+          <span class="etape__delai">3 à 24 mois</span>
+          <h3>Scolarisation</h3>
+          <p>Retour à l’école ou entrée en apprentissage, avec un projet individuel revu tous les trois mois avec l’enfant.</p>
+        </li>
+        <li class="etape reveal" data-delai="4">
+          <span class="etape__puce" aria-hidden="true">05</span>
+          <span class="etape__delai">Puis 12 mois</span>
+          <h3>Sortie accompagnée</h3>
+          <p>Réunification familiale, famille d’accueil ou logement autonome, suivie de visites régulières pendant un an.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ====================== TÉMOIGNAGE ====================== -->
+  <section class="section">
+    <div class="colonne">
+      <figure class="temoignage reveal">
+        <img src="assets/img/photos/portrait.jpg" alt="Portrait d’une jeune fille accueillie au centre." width="800" height="800" loading="lazy">
+        <div>
+          <blockquote>Un enfant qui finit par dormir sans surveiller la porte, c’est le signe que le travail peut commencer.</blockquote>
+          <figcaption>
+            <strong>Éducatrice référente</strong>
+            Unité des 6-11 ans, au CAPEDS depuis 2019
+          </figcaption>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ====================== SOUTENIR ====================== -->
+  <section class="soutien" id="soutenir">
+    <div class="soutien__fond">
+      <img src="assets/img/photos/groupe.jpg" alt="" width="1200" height="800" loading="lazy">
+    </div>
+    <div class="colonne">
+      <div>
+        <h2>Le centre a besoin de la ville autour de lui.</h2>
+        <p>Devenir famille d’accueil, parrainer la scolarité d’un enfant, ouvrir un poste d’apprentissage, fournir du matériel : plusieurs engagements sont ouverts aux particuliers, aux entreprises et aux institutions.</p>
+      </div>
+      <div class="soutien__actions">
+        <a class="bouton bouton--primaire" href="contact.html">Devenir famille d’accueil</a>
+        <a class="bouton bouton--fantome" href="contact.html">Proposer un partenariat</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== CONTACT ====================== -->
+  <section class="section" id="contact">
+    <div class="colonne">
+      <div class="entete-section reveal">
+        <p class="etiquette">Contact</p>
+        <h2>Nous joindre</h2>
+        <p>Pour un enfant en danger, appelez : c’est toujours plus rapide qu’un message.</p>
+        <span class="filet" aria-hidden="true"></span>
+      </div>
+
+      <div class="contact">
+        <div class="coordonnees reveal">
+          <div class="coordonnee">
+            <span class="coordonnee__icone" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.7 2Z"/></svg>
+            </span>
+            <div>
+              <h3>Signalement et urgences</h3>
+              <p><a href="tel:+24100000000">+241 00 00 00 00</a> &mdash; 24h/24, 7j/7, appel gratuit et confidentiel.</p>
+            </div>
+          </div>
+
+          <div class="coordonnee">
+            <span class="coordonnee__icone" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2.5 6 9.5 7 9.5-7"/></svg>
+            </span>
+            <div>
+              <h3>Secrétariat</h3>
+              <p><a href="mailto:contact@capeds.ga">contact@capeds.ga</a> &mdash; adresse à confirmer par le centre.</p>
+            </div>
+          </div>
+
+          <div class="coordonnee">
+            <span class="coordonnee__icone" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10.5c0 5.5-8 11.5-8 11.5s-8-6-8-11.5a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10.5" r="3"/></svg>
+            </span>
+            <div>
+              <h3>Adresse</h3>
+              <p>CAPEDS, Angondjé, Libreville, province de l’Estuaire, Gabon. Accueil physique du lundi au samedi, 7h30 &ndash; 18h00.</p>
+            </div>
+          </div>
+
+          <div class="coordonnee">
+            <span class="coordonnee__icone" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M9 13h6"/><path d="M9 17h4"/></svg>
+            </span>
+            <div>
+              <h3>Documents publics</h3>
+              <p>Charte de protection de l’enfance, règlement intérieur et rapport d’activité, consultables au secrétariat.</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="formulaire reveal" data-delai="1" id="formulaire-contact" novalidate>
+          <h3>Écrire au centre</h3>
+          <div class="champ">
+            <label for="objet">Objet de votre message</label>
+            <select id="objet" name="objet">
+              <option>Signaler une situation d’enfant</option>
+              <option>Devenir famille d’accueil</option>
+              <option>Proposer un partenariat ou un don</option>
+              <option>Demande de stage ou candidature</option>
+              <option>Autre demande</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label for="nom">Nom et qualité</label>
+            <input type="text" id="nom" name="nom" autocomplete="name" placeholder="Nom, fonction ou lien avec l’enfant">
+          </div>
+          <div class="champ">
+            <label for="courriel">Courriel ou téléphone</label>
+            <input type="text" id="courriel" name="courriel" autocomplete="email" placeholder="Pour que le secrétariat puisse vous rappeler">
+          </div>
+          <div class="champ">
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" placeholder="Décrivez la situation ou votre demande."></textarea>
+            <span class="champ__aide">N’indiquez pas le nom complet d’un enfant dans ce formulaire. Pour une urgence, appelez la ligne de signalement.</span>
+          </div>
+          <div class="formulaire__pied">
+            <button class="bouton bouton--marine" type="submit">Envoyer le message</button>
+            <p class="formulaire__etat" id="etat-formulaire" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="colonne">
+    <div class="pied__haut">
+      <div>
+        <div class="pied__marque">
+          <span class="marque__pastille"><img src="assets/img/logo-capeds.jpg" alt="" width="56" height="56"></span>
+          <span class="marque__texte">
+            <span class="marque__nom">CAPEDS</span>
+            <span class="marque__sous">Angondjé &middot; Libreville</span>
+          </span>
+        </div>
+        <p style="max-width:36ch">Centre d’Accueil pour Enfants en Difficultés Sociales d’Angondjé. Accueil, protection et éducation des enfants de la province de l’Estuaire.</p>
+      </div>
+      <div>
+        <h3>Le centre</h3>
+        <ul>
+          <li><a href="le-centre.html">Présentation</a></li>
+          <li><a href="le-centre.html#missions">Nos missions</a></li>
+          <li><a href="le-centre.html#parcours">Parcours de l’enfant</a></li>
+          <li><a href="actions.html">Nos actions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Agir</h3>
+        <ul>
+          <li><a href="contact.html#signaler">Signaler un enfant</a></li>
+          <li><a href="soutenir.html">Soutenir le centre</a></li>
+          <li><a href="soutenir.html#famille">Devenir famille d’accueil</a></li>
+          <li><a href="contact.html#autres">Candidatures et stages</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Informations</h3>
+        <ul>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="charte.html">Charte de protection de l’enfance</a></li>
+          <li><a href="accessibilite.html">Accessibilité</a></li>
+          <li><a href="plan-du-site.html">Plan du site</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pied__bas">
+      <span>&copy; 2026 CAPEDS &middot; Établissement public à caractère social</span>
+      <span>Ligne de signalement 24h/24 : +241 00 00 00 00</span>
+    </div>
+  </div>
+</footer>
+
+<button class="remonter" id="remonter" data-visible="non" type="button" aria-label="Revenir en haut de la page">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+  <!-- ====================================================================
+       BANDEAU DE MAQUETTE
+       A RETIRER le jour de la mise en ligne reelle : supprimer cette ligne
+       dans les neuf pages, ou ajouter .maquette{display:none} au CSS.
+       Il est la parce que les chiffres, le telephone et les photographies
+       de cette version sont provisoires.
+       ==================================================================== -->
+  <p class="maquette">Maquette de présentation &middot; chiffres, téléphone et photographies provisoires</p>
+</body>
+</html>
