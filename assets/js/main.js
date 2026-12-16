@@ -60,6 +60,11 @@
       if (faits >= essentielles.length) { fermer(); }
     }
 
+    /* Sortie en un seul palier. L'enchainement precedent empilait trois
+       minuteries ; chacune se paie, car le fil principal est occupe au
+       demarrage et rend la main en retard. Mesure a l'appui : 320 ms
+       demandes devenaient 677 ms reels. Une seule attente, calee sur la
+       transition du CSS, tient la promesse. */
     function fermer() {
       if (ferme) { return; }
       ferme = true;
@@ -67,13 +72,11 @@
       var reste = Math.max(0, MINI - (Date.now() - debut));
       window.setTimeout(function () {
         cible = 1;
+        ecran.setAttribute('data-sortie', 'oui');
         window.setTimeout(function () {
-          ecran.setAttribute('data-sortie', 'oui');
-          window.setTimeout(function () {
-            document.documentElement.removeAttribute('data-demarrage');
-          }, 320);
+          document.documentElement.removeAttribute('data-demarrage');
           ensuite.forEach(function (src) { charger(src, function () {}); });
-        }, 200);
+        }, 300);
       }, reste);
     }
 
