@@ -591,14 +591,14 @@ html[data-demarrage="on"] .demarrage{
   background:
     radial-gradient(90% 70% at 50% 42%, var(--marine-800) 0%, var(--marine-900) 62%, #060e1f 100%);
   opacity:1;visibility:visible;
-  transition:opacity .6s ease,visibility .6s;
+  transition:opacity .42s ease,visibility .42s;
 }
 .demarrage[data-sortie="oui"]{opacity:0;visibility:hidden}
 
 .demarrage__bloc{
   display:grid;justify-items:center;text-align:center;
   padding:2rem;
-  transition:transform .6s cubic-bezier(.22,.61,.36,1),opacity .5s ease;
+  transition:transform .42s cubic-bezier(.22,.61,.36,1),opacity .34s ease;
 }
 .demarrage[data-sortie="oui"] .demarrage__bloc{transform:translateY(-16px) scale(.98);opacity:0}
 

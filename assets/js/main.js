@@ -5,10 +5,10 @@
   'use strict';
 
   /* ---------- Ecran de demarrage ----------
-     Il attend les images qui se voient tout de suite : le logo et les
-     deux premiers fonds du carrousel. Un temps minimum l'empeche de
-     clignoter, un temps maximum l'empeche de retenir le visiteur. Les
-     quatre autres fonds se chargent derriere, pendant la lecture. */
+     Il n'attend que ce qui se voit a la premiere seconde : le logo et
+     le fond du premier volet. Tout le reste du carrousel se charge
+     derriere, pendant que le visiteur lit. Un temps minimum empeche
+     l'ecran de clignoter, un temps maximum l'empeche de retenir. */
   (function demarrage() {
     var ecran = document.getElementById('demarrage');
     if (!ecran || document.documentElement.getAttribute('data-demarrage') !== 'on') { return; }
@@ -17,17 +17,17 @@
     var valeur = document.getElementById('demarrage-valeur');
     var essentielles = [
       'assets/img/logo-capeds.jpg',
-      'assets/img/photos/hero-accueil.jpg',
-      'assets/img/photos/protection.jpg'
+      'assets/img/photos/hero-accueil.jpg'
     ];
     var ensuite = [
+      'assets/img/photos/protection.jpg',
       'assets/img/photos/soins.jpg',
       'assets/img/photos/ecole.jpg',
       'assets/img/photos/marche.jpg',
       'assets/img/photos/groupe.jpg'
     ];
-    var MINI = 900;
-    var MAXI = 4200;
+    var MINI = 420;
+    var MAXI = 2000;
     var debut = Date.now();
     var faits = 0;
     var ferme = false;
@@ -71,9 +71,9 @@
           ecran.setAttribute('data-sortie', 'oui');
           window.setTimeout(function () {
             document.documentElement.removeAttribute('data-demarrage');
-          }, 650);
+          }, 400);
           ensuite.forEach(function (src) { charger(src, function () {}); });
-        }, 420);
+        }, 240);
       }, reste);
     }
 
