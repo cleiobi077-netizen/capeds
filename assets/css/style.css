@@ -1068,3 +1068,229 @@ html[data-demarrage="on"] .demarrage{
   .maquette__detail{display:none}
 }
 /* .maquette{display:none} */
+
+/* =========================================================
+   Affiche : un seul objectif
+   Composition type affiche : un grand telephone a gauche,
+   d'ou le sujet sort par le haut, les missions a droite.
+   ========================================================= */
+.affiche{
+  position:relative;z-index:2;
+  margin-top:clamp(-56px,-4vw,-28px);
+  padding:clamp(3.2rem,6.4vw,5.4rem) 0 clamp(3.2rem,6.4vw,5rem);
+  border-radius:clamp(26px,3.4vw,44px);
+  background:
+    radial-gradient(128% 98% at 74% -12%,#fff 0%,rgba(255,255,255,0) 62%),
+    linear-gradient(180deg,var(--marine-050) 0%,#fff 76%);
+}
+.affiche__entete{max-width:62ch;margin-bottom:clamp(2.2rem,4.6vw,3.4rem)}
+.affiche__entete h2{margin:.5rem 0 .9rem;font-size:clamp(1.85rem,3.9vw,2.85rem);line-height:1.14;color:var(--marine-800)}
+.affiche__entete .texte-courant{margin:0;color:var(--encre-70)}
+.affiche__note{margin:clamp(1.8rem,3.4vw,2.6rem) 0 0}
+
+.affiche__corps{
+  display:grid;
+  grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);
+  gap:clamp(1.8rem,4.4vw,4rem);
+  align-items:center;
+}
+
+/* ---- la scene du telephone ---- */
+.affiche__scene{
+  position:relative;
+  display:grid;place-items:center;
+  padding-top:clamp(104px,14vw,196px);
+}
+.affiche__halo{
+  position:absolute;z-index:0;top:8%;
+  width:min(132%,580px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 50% 44%,
+    rgba(47,88,163,.17) 0%,rgba(47,88,163,.07) 44%,rgba(47,88,163,0) 71%);
+  pointer-events:none;
+}
+
+.telephone{
+  --bord:clamp(9px,1.05vw,13px);
+  --coins:clamp(34px,3.8vw,48px);
+  --photo-w:205%;
+  --photo-t:-46%;
+  position:relative;z-index:1;
+  width:clamp(246px,28vw,340px);
+  aspect-ratio:9/18.6;
+  padding:var(--bord);
+  border-radius:var(--coins);
+  background:linear-gradient(158deg,var(--marine-700) 0%,var(--marine-900) 54%,#050d20 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.09),
+    inset 0 2px 2px rgba(255,255,255,.16),
+    0 36px 76px -24px rgba(10,23,51,.56),
+    0 12px 26px -14px rgba(10,23,51,.42);
+  transform:rotate(-2.4deg);
+}
+.telephone__ecran{
+  position:relative;height:100%;overflow:hidden;
+  border-radius:calc(var(--coins) - var(--bord));
+  background:var(--marine-900);
+}
+/* Les deux couches de photo partagent exactement la meme geometrie. */
+.telephone__photo,
+.telephone__sortie img{
+  position:absolute;display:block;
+  left:50%;top:var(--photo-t);
+  width:var(--photo-w);height:auto;
+  max-width:none; /* la regle globale img{max-width:100%} ecraserait le cadrage */
+  transform:translateX(-50%);
+}
+.telephone__sortie{
+  position:absolute;inset:var(--bord);z-index:3;pointer-events:none;
+  filter:drop-shadow(0 18px 28px rgba(10,23,51,.3));
+}
+/* Le masque porte sur l'image, pas sur le conteneur : un masque pose sur le
+   conteneur se repete par defaut, et la repetition effacait justement la
+   partie qui deborde du cadre. En coordonnees d'image, l'ellipse se cale
+   sur le visage une bonne fois pour toutes. */
+.telephone__sortie img{
+  -webkit-mask-image:radial-gradient(ellipse 23% 19.5% at 51% 28.5%,#000 74%,rgba(0,0,0,0) 100%);
+          mask-image:radial-gradient(ellipse 23% 19.5% at 51% 28.5%,#000 74%,rgba(0,0,0,0) 100%);
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+}
+.telephone__voile{
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(10,23,51,0) 44%,rgba(10,23,51,.14) 62%,rgba(10,23,51,.86) 100%);
+}
+.telephone__legende{position:absolute;left:0;right:0;bottom:0;padding:1.3rem 1.15rem 1.35rem;color:#fff}
+.telephone__etat{
+  display:inline-flex;align-items:center;gap:.42rem;
+  padding:.3rem .72rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  font-family:var(--display);font-size:.68rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+}
+.telephone__etat::before{content:"";width:6px;height:6px;border-radius:50%;background:#49d06f}
+.telephone__legende p{margin:.6rem 0 0;font-size:.95rem;line-height:1.4;color:rgba(255,255,255,.93)}
+/* Pas d'encoche : elle tombait en travers du visage qui sort du cadre. */
+.telephone__encoche{display:none}
+
+/* ---- jetons qui flottent autour du telephone ---- */
+.affiche__jeton{
+  position:absolute;z-index:4;
+  display:inline-flex;align-items:center;gap:.52rem;
+  padding:.58rem 1rem;border-radius:999px;
+  background:#fff;border:1px solid var(--trait);
+  box-shadow:0 16px 34px -14px rgba(10,23,51,.36);
+  font-family:var(--display);font-size:.8rem;font-weight:600;color:var(--marine-700);
+  white-space:nowrap;
+}
+.affiche__jeton::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--vert);flex:none}
+.affiche__jeton--a{top:31%;left:-7%;animation:flotter 6.5s ease-in-out infinite}
+.affiche__jeton--b{top:56%;right:-9%;animation:flotter 7.4s ease-in-out .9s infinite}
+.affiche__jeton--c{bottom:12%;left:-6%;animation:flotter 8s ease-in-out 1.7s infinite}
+@keyframes flotter{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+
+/* ---- les missions ---- */
+.affiche__missions{
+  list-style:none;margin:0;padding:0;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.05rem;
+}
+.affiche__mission{
+  position:relative;display:flex;flex-direction:column;overflow:hidden;
+  background:#fff;border:1px solid var(--trait);border-radius:24px;
+  padding:1.55rem 1.4rem 1.35rem;box-shadow:var(--ombre);
+  transition:transform var(--transition),box-shadow var(--transition),border-color var(--transition);
+}
+.affiche__mission::before{
+  content:"";position:absolute;top:0;left:50%;width:0;height:3px;
+  background:linear-gradient(90deg,var(--marine-500),var(--vert));
+  transition:left var(--transition),width var(--transition);
+}
+.affiche__mission:hover::before{left:0;width:100%}
+.affiche__mission:hover{transform:translateY(-6px);box-shadow:var(--ombre-haute);border-color:var(--marine-200)}
+.affiche__rang{
+  position:absolute;top:1.1rem;right:1.25rem;
+  font-family:var(--display);font-size:1.7rem;font-weight:600;
+  color:var(--marine-100);line-height:1;
+}
+.affiche__icone{
+  width:46px;height:46px;flex:none;display:grid;place-items:center;
+  border-radius:14px;background:var(--marine-100);color:var(--marine-600);
+  transition:background var(--transition),color var(--transition),transform var(--transition);
+}
+.affiche__mission:hover .affiche__icone{background:var(--marine-500);color:#fff;transform:translateY(-3px) rotate(-7deg)}
+.affiche__mission h3{margin:.95rem 0 .5rem;font-size:1.12rem;color:var(--marine-800);padding-right:2.2rem}
+.affiche__mission p{margin:0 0 1rem;font-size:.95rem;line-height:1.55;color:var(--encre-60)}
+.affiche__mission .bouton{margin-top:auto;align-self:flex-start}
+
+@media (max-width:1040px){
+  .affiche__corps{grid-template-columns:1fr;gap:clamp(2.4rem,6vw,3.4rem)}
+  .affiche__scene{padding-top:clamp(84px,16vw,130px)}
+  .telephone{width:clamp(250px,42vw,320px)}
+  .affiche__jeton--a{left:2%}
+  .affiche__jeton--b{right:2%}
+  .affiche__jeton--c{left:0}
+}
+@media (max-width:620px){
+  .affiche__missions{grid-template-columns:1fr}
+  .affiche__jeton{font-size:.72rem;padding:.48rem .8rem}
+  .affiche__jeton--a{top:30%;left:-2%}
+  .affiche__jeton--b{top:58%;right:-2%}
+  .affiche__jeton--c{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .affiche__jeton{animation:none}
+}
+
+/* =========================================================
+   L'enceinte : infographie du terrain
+   ========================================================= */
+.enceinte{background:linear-gradient(180deg,#fff 0%,var(--marine-050) 100%)}
+.enceinte .entete-section{max-width:64ch}
+.enceinte .entete-section h2{font-size:clamp(1.7rem,3.5vw,2.5rem);line-height:1.16;color:var(--marine-800)}
+
+.enceinte__visuel{
+  margin:clamp(2rem,4vw,3rem) 0 0;
+  border-radius:clamp(24px,3vw,34px);
+  overflow:hidden;
+  border:1px solid var(--trait);
+  background:#fff;
+  box-shadow:0 26px 64px -28px rgba(10,23,51,.34);
+}
+.enceinte__dessin{display:block;width:100%;height:auto}
+.enceinte__visuel figcaption{
+  padding:.95rem clamp(1rem,2.4vw,1.6rem) 1.05rem;
+  border-top:1px solid var(--trait);
+  background:var(--marine-050);
+  font-size:.85rem;color:var(--encre-60);
+}
+
+.enceinte__reperes{
+  list-style:none;margin:clamp(1.6rem,3.2vw,2.4rem) 0 0;padding:0;
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;
+}
+.repere{
+  position:relative;
+  padding:1.35rem 1.3rem 1.3rem;
+  border-radius:22px;background:#fff;border:1px solid var(--trait);
+  transition:transform var(--transition),border-color var(--transition),box-shadow var(--transition);
+}
+.repere:hover{transform:translateY(-5px);border-color:var(--marine-200);box-shadow:var(--ombre)}
+.repere__rang{
+  display:inline-block;margin-bottom:.6rem;
+  font-family:var(--display);font-size:.78rem;font-weight:600;letter-spacing:.14em;
+  color:var(--vert);
+}
+.repere h3{margin:0 0 .45rem;font-size:1.03rem;color:var(--marine-800);line-height:1.3}
+.repere p{margin:0;font-size:.91rem;line-height:1.55;color:var(--encre-60)}
+
+.enceinte__pied{display:flex;flex-wrap:wrap;gap:.8rem;margin:clamp(1.6rem,3vw,2.2rem) 0 0}
+
+@media (max-width:980px){
+  .enceinte__reperes{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .enceinte__reperes{grid-template-columns:1fr}
+}
+/* Le dessin se recadre seul : en « slice », un cadre plus haut que large
+   montre une bande plus etroite, centree sur le portail. Pas de JS. */
+.enceinte__dessin{aspect-ratio:1200/510;height:auto}
+@media (max-width:900px){.enceinte__dessin{aspect-ratio:1200/660}}
+@media (max-width:620px){.enceinte__dessin{aspect-ratio:1200/900}}
+@media (max-width:420px){.enceinte__dessin{aspect-ratio:1200/1040}}

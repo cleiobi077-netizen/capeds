@@ -138,6 +138,30 @@ Chaque `.bloc` est aussi passé au système d’apparition (`.reveal`) : la sect
 
 Garde-fous : la page est complète sans JavaScript, un garde-fou en ligne retire l'état d'animation au bout de 2,5 s si le script n'a pas démarré, un filet de sécurité révèle tout au bout de 5 s, et `prefers-reduced-motion: reduce` coupe l'ensemble du mouvement.
 
+## Les deux affiches de l’accueil
+
+Deux compositions tiennent la page d’accueil après le carrousel. Ce ne sont pas des images : tout est fait en HTML, en CSS et en SVG, donc tout reste net à n’importe quelle taille et rien ne pèse.
+
+### « Un seul objectif » — le téléphone
+
+Un grand téléphone penché, et l’enfant qui en sort par le haut. L’effet tient en trois pièces :
+
+1. **Une seule photo, affichée deux fois.** `.telephone__photo` est dans l’écran, qui la rogne ; `.telephone__sortie img` est posée par-dessus, hors du rognage.
+2. **Les deux couches partagent la même géométrie**, portée par trois variables sur `.telephone` : `--photo-w`, `--photo-t` et `--bord`. C’est ce qui rend le raccord **invisible par construction** : au-dessus du bord, les pixels sont les mêmes des deux côtés.
+3. **Le masque est sur l’image, pas sur son conteneur**, et calé en coordonnées d’image : `radial-gradient(ellipse 23% 19.5% at 51% 28.5%)`, c’est-à-dire une ellipse autour du visage. Posé sur le conteneur, le masque se répétait — `mask-repeat` vaut `repeat` par défaut — et la répétition effaçait précisément la partie qui déborde.
+
+Pour changer de photo, il suffit de reprendre les trois pourcentages du masque : ils disent où est le visage dans l’image, en proportion de l’image. Pas d’encoche sur le téléphone : elle tombait en travers du visage.
+
+Les quatre missions sont à droite, en cartes numérotées. Elles remplacent les trois piliers du premier jet, dont elles reprennent le texte mot pour mot, plus le retour en famille.
+
+### « L’établissement » — le portail
+
+Une infographie SVG, dessinée et non photographiée : clôture sur toute la largeur, portail à deux battants, arche, emblème du centre en couronnement et cadre à son nom suspendu dessous. Les barreaux sont engendrés par une boucle, pas écrits à la main.
+
+**Trois plans, trois valeurs de bleu** — le bâtiment au fond en `#2f58a3`, la clôture devant en `#17305f`, le portail plus sombre encore en `#0f2550`. C’est ce qui donne la profondeur sans une seule ombre portée.
+
+**Le dessin se recadre seul.** Il porte `preserveAspectRatio="xMidYMid slice"`, et c’est le CSS qui fixe la proportion du cadre : `1200/510` en grand écran, jusqu’à `1200/1040` sous 420 px. Un cadre plus haut que large montre une bande plus étroite, centrée sur le portail — donc sur un téléphone l’emblème et le nom restent gros et lisibles au lieu de se réduire à un trait. Aucun JavaScript. C’est pour cela que le cadre au nom du centre est passé sous l’arche : tout ce qui compte devait tenir dans la bande centrale.
+
 ## Arrondis
 
 Le premier jet était trop raide. Tous les rayons ont été repris à la hausse, depuis les deux jetons de la feuille de style :
