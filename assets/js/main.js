@@ -26,7 +26,7 @@
       'assets/img/photos/marche.jpg',
       'assets/img/photos/groupe.jpg'
     ];
-    var MINI = 420;
+    var MINI = 300;
     var MAXI = 2000;
     var debut = Date.now();
     var faits = 0;
@@ -71,9 +71,9 @@
           ecran.setAttribute('data-sortie', 'oui');
           window.setTimeout(function () {
             document.documentElement.removeAttribute('data-demarrage');
-          }, 400);
+          }, 320);
           ensuite.forEach(function (src) { charger(src, function () {}); });
-        }, 240);
+        }, 200);
       }, reste);
     }
 

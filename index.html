@@ -7,11 +7,15 @@
 <meta name="claude:search" content="Site institutionnel du CAPEDS, Centre d'Accueil pour Enfants en Difficultes Sociales d'Angondje, a Libreville au Gabon. La page presente la mission du centre, ses domaines d'action, le parcours d'un enfant recueilli, ses actions recentes en photos, un temoignage, un appel au soutien et un formulaire de contact. Design corporate bleu marine avec hero photographique plein cadre, navigation transparente, cartes a cheval sur le hero et bande marine de realisations. Autres noms : site CAPEDS, centre d'accueil enfants Gabon, landing page institution publique.">
 <meta name="description" content="Le CAPEDS, Centre d'Accueil pour Enfants en Difficultés Sociales d'Angondjé, met à l'abri les enfants signalés à Libreville : accueil d'urgence 24h/24, protection, soins, scolarisation et retour en famille.">
 <link rel="icon" href="assets/img/logo-capeds.jpg">
+<!-- Les deux images que l’ecran de demarrage attend. Prechargees ici,
+     elles partent avec la page au lieu d’attendre que le script tourne. -->
+<link rel="preload" as="image" href="assets/img/logo-capeds.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/photos/hero-accueil.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
-<script>(function(d){var r=d.documentElement;r.setAttribute('data-motion','on');r.setAttribute('data-demarrage','on');setTimeout(function(){r.removeAttribute('data-demarrage');},5000);setTimeout(function(){if(!window.__capeds){r.removeAttribute('data-motion');r.removeAttribute('data-demarrage');}},2500);})(document);</script>
+<script>(function(d){var r=d.documentElement;r.setAttribute('data-motion','on');r.setAttribute('data-demarrage','on');setTimeout(function(){r.removeAttribute('data-demarrage');},3000);setTimeout(function(){if(!window.__capeds){r.removeAttribute('data-motion');r.removeAttribute('data-demarrage');}},2500);})(document);</script>
 </head>
 <body>
   <!-- ====================== ECRAN DE DEMARRAGE ====================== -->
